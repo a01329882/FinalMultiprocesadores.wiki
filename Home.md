@@ -52,12 +52,12 @@ Seguido, en disco de arranque, dar Click en Cambiar para buscar la imagen o dist
 ![imagen](https://user-images.githubusercontent.com/81031790/203181355-3c2815da-e95a-4b06-9a5c-81d5e7265384.png)
 
 La computadora utilizada durante el semestre para las actividades cuenta con un procesador de 64-bits AMD A8-7410 APU y memoria de 12GB en Windows 10. 
-# Desarrollo
 ## Abrir instancia de la Máquina Virtual
 
 ![imagen](https://user-images.githubusercontent.com/81031790/203182109-3b059159-b405-4e16-ba39-d9d99f254073.png)
 
 En la siguiente pantalla, primero se deberá Iniciar la instancia dando click en el botón señalado en la parte superior derecha. Seguido, dar click en el botón a lado de SSH y presionar la opción de Abrir en otra ventana del navegador. En caso de que no abra, seguramente hay que habilitar los pop-ups de la ventana y refrescar la pestaña.
+
 ## Desarrollo de actividades a realizar.
 Puesto que el procedimiento es el mismo para todas las actividades a realizar, se explicará solo una vez el proceso.
 Los comandos más importantes a utilizar son los siguientes:
@@ -80,6 +80,17 @@ Posteriormente para compilar los archivos hay 3 maneras o factores a tomar en cu
 3. Si el archivo llega a tener loops muy largos que comprometan al sistema, el compilador se protegerá de algún buffer overflow. GCC se protege por medio de su herramienta _-fstack-protector_. En el caso de la actividad 2.2, éste protector se deberá deshabilitar, puesto que éste causa que se llegue a un `*** stack smashing detected ***` y el programa no será ejecutado. Para ello, el archivo deberá ser compilado como `gcc file.c -fno-stack-protector`
 Con la combinación de todas las opciones un archivo podrá ser compilado como `gcc -fopenmp file.c -fno-stack-protector -lm`.
 Finalmente, para correr el archivo compilado, se ejecuta `./a.out`
+## Subida y descarga de archivos
+![imagen](https://user-images.githubusercontent.com/81031790/203245565-dab6a822-aa85-4069-86d0-90ed7ab0d239.png)
+
+Para subir y descargar archivos en la maquina virtual, Google Cloud cuenta con herramientas que facilitan ésto. Así como se indica en la imagen, en la esquina superior derecha podemos encontrar dos botones: Subir archivo y Descargar Archivo.
+Para la subida de archivos el método es sencillo, solo se debera escoger el archivo a subir y la VM lo subirá en el directorio principal.
+
+![imagen](https://user-images.githubusercontent.com/81031790/203246422-03fbf142-966b-401d-85d5-2e0f4124f362.png)
+
+Para la descarga, se deberá señalar la dirección raíz de ubicación del archivo. Para ubicar qué dirección indicar en este espacio, se puede usar el comando `pwd`. Con esta dirección brindada, solo se debe señalar el nombre del archivo. Por ejemplo: `/home/roberto_lopezorea/act2-1/dafto.bmp`, la cual es la dirección del archivo generado en la actividad 2.1
+
+
 # Resultados
 Para visualizar los códigos y archivos generados, se podrá checar en las carpetas del repositorio
 ## Maquina virtual (Ubuntu 18.04LTS - 4GB RAM)
@@ -91,3 +102,26 @@ Para visualizar los códigos y archivos generados, se podrá checar en las carpe
 ![imagen](https://user-images.githubusercontent.com/81031790/203190482-77a54ad7-096f-44ca-833a-6bf7df9f5dde.png)
 ![imagen](https://user-images.githubusercontent.com/81031790/203190700-9cdbaecd-c4a6-4b42-9a71-19f36a9e3a90.png)
 ![imagen](https://user-images.githubusercontent.com/81031790/203190853-37aae455-46bc-47cf-a720-794ad36a6f01.png)
+### Actividad 2.1
+![imagen](https://user-images.githubusercontent.com/81031790/203244989-22389fbd-3dd3-4484-b725-6306d0ca4701.png)
+### Actividad 2.2
+![imagen](https://user-images.githubusercontent.com/81031790/203244678-781b59a2-c75a-4902-bc04-ee681f8f796c.png)
+
+## Computadora (Windows - 12GB RAM)
+### Actividad 1.3
+![imagen](https://user-images.githubusercontent.com/81031790/203249993-86102e8d-7dac-47b7-a4c0-8d888a66a2d3.png)
+### Actividad 1.4
+![imagen](https://user-images.githubusercontent.com/81031790/203250227-0597aacf-4f6c-49db-be5d-025c45278a65.png)
+### Actividad 1.5
+![imagen](https://user-images.githubusercontent.com/81031790/203250561-c5fcfc3a-feea-4fa2-ac88-51e334a71144.png)
+![imagen](https://user-images.githubusercontent.com/81031790/203251047-23fcf719-c517-4983-b31b-9ea3b4cf7bd1.png)
+![imagen](https://user-images.githubusercontent.com/81031790/203251382-75da7828-877f-42b9-821d-4acb79646fad.png)
+### Actividad 2.1
+![imagen](https://user-images.githubusercontent.com/81031790/203249305-42bce9e7-6e6e-459b-97d2-bb7e7e50a413.png)
+### Actividad 2.2
+![imagen](https://user-images.githubusercontent.com/81031790/203248562-9e4ebaec-517c-4fcd-a1a8-20f2f227c44d.png)
+
+# Referencias
+* https://askubuntu.com/questions/465877/how-to-move-one-file-to-a-folder-using-terminal
+* https://stackoverflow.com/questions/61115393/stack-smashing-detected-unknown-terminated-aborted-core-dumped-erro
+* https://stackoverflow.com/questions/34651046/deleting-multiple-files-in-linux
