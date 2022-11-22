@@ -121,6 +121,38 @@ Para visualizar los códigos y archivos generados, se podrá checar en las carpe
 ### Actividad 2.2
 ![imagen](https://user-images.githubusercontent.com/81031790/203248562-9e4ebaec-517c-4fcd-a1a8-20f2f227c44d.png)
 
+# Comparación de resultados y Conclusiones
+## Actividad 1.3
+* **VM**= _0.00084s_
+* **Laptop**= _0.016s_
+* `VM gana`
+## Actividad 1.4
+* **VM**= _0.002189s_
+* **Laptop**= _0.005s_
+* `VM gana`
+## Actividad 1.5.1
+* **VM**= _0.010686s_
+* **Laptop**= _0.065s_
+* `VM gana`
+## Actividad 1.5.2
+* **VM**= _0.002182s_
+* **Laptop**= _0.011s_
+* `VM gana`
+## Actividad 1.5.3
+* **VM**= _0.001603s_
+* **Laptop**= _0.004s_
+* `VM gana`
+## Actividad 2.1
+* **VM**= _0.526730s_
+* **Laptop**= _8.724s_
+* `VM gana`
+## Actividad 2.2
+* **VM**= _11min, 38s_
+* **Laptop**= _29min, 53s_
+* `VM gana`
+
+Creo que los resultados son evidentes, una maquina virtual tiene mejor desempeño en cada uno de los rubros probados durante el semestre. Esto se puede deber gracias a que una maquina virtual no tiene tantos procesos en segundo plano que manipular comparado con una computadora real, asi como estar pendiente de cosas como periféricos u otros dispositivos que una computadora deberá estar al pendiente.
+
 # Referencias
 * https://askubuntu.com/questions/465877/how-to-move-one-file-to-a-folder-using-terminal
 * https://stackoverflow.com/questions/61115393/stack-smashing-detected-unknown-terminated-aborted-core-dumped-erro
