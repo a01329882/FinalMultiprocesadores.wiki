@@ -83,3 +83,11 @@ Finalmente, para correr el archivo compilado, se ejecuta `./a.out`
 # Resultados
 Para visualizar los códigos y archivos generados, se podrá checar en las carpetas del repositorio
 ## Maquina virtual (Ubuntu 18.04LTS - 4GB RAM)
+### Actividad 1.3
+![imagen](https://user-images.githubusercontent.com/81031790/203189967-464f2f67-2e10-4adc-8d0b-f62fd2abfedf.png)
+### Actividad 1.4
+![imagen](https://user-images.githubusercontent.com/81031790/203190107-d95fd9c4-4f57-4d6a-90b9-faf21c27fa6f.png)
+### Actividad 1.5
+![imagen](https://user-images.githubusercontent.com/81031790/203190482-77a54ad7-096f-44ca-833a-6bf7df9f5dde.png)
+![imagen](https://user-images.githubusercontent.com/81031790/203190700-9cdbaecd-c4a6-4b42-9a71-19f36a9e3a90.png)
+![imagen](https://user-images.githubusercontent.com/81031790/203190853-37aae455-46bc-47cf-a720-794ad36a6f01.png)
